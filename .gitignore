@@ -1,0 +1,29 @@
+# Virtual environment (multi-GB — must never touch git history)
+ats_env/
+
+# Data: Kaggle corpus (license/PII) and pipeline outputs
+# data/README.md is force-added, see push procedure
+data/
+
+# Editor / IDE
+.vscode/
+
+# Streamlit secrets (config.toml IS committed — it carries the theme)
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Trained model artifacts (regenerated via src/classifier.py)
+*.pkl
+*.joblib
+
+# Office temp files
+~$*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,9 @@
+streamlit
+sentence-transformers
+scikit-learn
+shap
+spacy
+PyMuPDF
+pandas
+openpyxl
+matplotlib
